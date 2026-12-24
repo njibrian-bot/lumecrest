@@ -1,0 +1,6 @@
+# Original logo, brochure and PowerPoints stay on this computer
+images/
+__pycache__/
+node_modules/
+.env*
+.claude/

@@ -1,0 +1,682 @@
+{
+"h16/1001": {
+"file": "1001.webp",
+"color": "#c1c1c1"
+},
+"h16/1002": {
+"file": "1002.webp",
+"color": "#b5b999"
+},
+"h16/1003": {
+"file": "1003.webp",
+"color": "#584731"
+},
+"h16/1004": {
+"file": "1004.webp",
+"color": "#767774"
+},
+"h16/1005": {
+"file": "1005.webp",
+"color": "#556270"
+},
+"h16/2001": {
+"file": "2001.webp",
+"color": "#e6e6e6"
+},
+"h16/2002": {
+"file": "2002.webp",
+"color": "#dbd6ba"
+},
+"h16/2003": {
+"file": "2003.webp",
+"color": "#725633"
+},
+"h16/2004": {
+"file": "2004.webp",
+"color": "#ababab"
+},
+"h16/2005": {
+"file": "2005.webp",
+"color": "#768c9d"
+},
+"h25/YX2504": {
+"file": "yx2504.webp",
+"color": "#a2bda5"
+},
+"h25/YX2505": {
+"file": "yx2505.webp",
+"color": "#a2b7bc"
+},
+"h25/YX2506": {
+"file": "yx2506.webp",
+"color": "#4b6d80"
+},
+"h25/YX2507": {
+"file": "yx2507.webp",
+"color": "#9d6561"
+},
+"h25/YX2508": {
+"file": "yx2508.webp",
+"color": "#a9a99a"
+},
+"h25/YX2509": {
+"file": "yx2509.webp",
+"color": "#b4b7b7"
+},
+"h25/YX2511": {
+"file": "yx2511.webp",
+"color": "#b8ad90"
+},
+"h25/YX2512": {
+"file": "yx2512.webp",
+"color": "#689d79"
+},
+"h25/YX2513": {
+"file": "yx2513.webp",
+"color": "#4f6d7e"
+},
+"h25/YX2518": {
+"file": "yx2518.webp",
+"color": "#bdaf8c"
+},
+"h25/YX2519": {
+"file": "yx2519.webp",
+"color": "#8d8a85"
+},
+"h25/YX2523": {
+"file": "yx2523.webp",
+"color": "#bbbdb6"
+},
+"h25/YX2522": {
+"file": "yx2522.webp",
+"color": "#a2aab2"
+},
+"h25/YX2521": {
+"file": "yx2521.webp",
+"color": "#6276a2"
+},
+"h25/YX2520": {
+"file": "yx2520.webp",
+"color": "#688eaf"
+},
+"h38/YX3811": {
+"file": "yx3811.webp",
+"color": "#e2e2e4"
+},
+"h38/YX3812": {
+"file": "yx3812.webp",
+"color": "#e6e2d4"
+},
+"h38/YX3813": {
+"file": "yx3813.webp",
+"color": "#69594f"
+},
+"h38/YX3814": {
+"file": "yx3814.webp",
+"color": "#75869a"
+},
+"h38/YX3815": {
+"file": "yx3815.webp",
+"color": "#828282"
+},
+"h38/YX3816": {
+"file": "yx3816.webp",
+"color": "#ededec"
+},
+"h38/YX3817": {
+"file": "yx3817.webp",
+"color": "#bdbdbe"
+},
+"h38/YX3818": {
+"file": "yx3818.webp",
+"color": "#bcb6a3"
+},
+"h38/YX3821": {
+"file": "yx3821.webp",
+"color": "#5d514b"
+},
+"h38/YX3822": {
+"file": "yx3822.webp",
+"color": "#626e7e"
+},
+"h38/YX3823": {
+"file": "yx3823.webp",
+"color": "#7d7d7d"
+},
+"h38/YX3824": {
+"file": "yx3824.webp",
+"color": "#ececec"
+},
+"h38/YX3825": {
+"file": "yx3825.webp",
+"color": "#eae2d4"
+},
+"h38/YX3826": {
+"file": "yx3826.webp",
+"color": "#8d8372"
+},
+"h38/YX3827": {
+"file": "yx3827.webp",
+"color": "#a2a2a2"
+},
+"h38/YX3828": {
+"file": "yx3828.webp",
+"color": "#323435"
+},
+"h38/YX3831": {
+"file": "yx3831.webp",
+"color": "#ececec"
+},
+"h38/YX3832": {
+"file": "yx3832.webp",
+"color": "#bfbcbb"
+},
+"h38/YX3833": {
+"file": "yx3833.webp",
+"color": "#eeeeee"
+},
+"h38/YX3834": {
+"file": "yx3834.webp",
+"color": "#9d9d9d"
+},
+"h38/YX3841": {
+"file": "yx3841.webp",
+"color": "#e7e7e7"
+},
+"h38/YX3842": {
+"file": "yx3842.webp",
+"color": "#b0abab"
+},
+"h38/YX3851": {
+"file": "yx3851.webp",
+"color": "#3d3f43"
+},
+"h38/YX3852": {
+"file": "yx3852.webp",
+"color": "#2f2f2f"
+},
+"h38/HPD-66101": {
+"file": "hpd-66101.webp",
+"color": "#c1c2c4"
+},
+"h38/HPD-66102": {
+"file": "hpd-66102.webp",
+"color": "#a49d93"
+},
+"h38/HPD-66109": {
+"file": "hpd-66109.webp",
+"color": "#818387"
+},
+"h38/HPD-65002": {
+"file": "hpd-65002.webp",
+"color": "#ece4da"
+},
+"h38/HPD-65102": {
+"file": "hpd-65102.webp",
+"color": "#dcd5cb"
+},
+"hsky/YX2514": {
+"file": "yx2514-sky.webp",
+"color": "#c0938d"
+},
+"hsky/YX2515": {
+"file": "yx2515-sky.webp",
+"color": "#6c5c4a"
+},
+"hsky/YX2516": {
+"file": "yx2516-sky.webp",
+"color": "#989c99"
+},
+"hsky/YX2517": {
+"file": "yx2517-sky.webp",
+"color": "#7e8071"
+},
+"hsky/YX2524": {
+"file": "yx2524-sky.webp",
+"color": "#617e88"
+},
+"hsky/YX3825": {
+"file": "yx3825-sky.webp",
+"color": "#e8d9b9"
+},
+"hsky/YX3827": {
+"file": "yx3827-sky.webp",
+"color": "#8c8889"
+},
+"hsky/YX3828": {
+"file": "yx3828-sky.webp",
+"color": "#212121"
+},
+"hsky/YX2535": {
+"file": "yx2535-sky.webp",
+"color": "#a3abb2"
+},
+"hsky/YX3824": {
+"file": "yx3824-sky.webp",
+"color": "#dfdfdf"
+},
+"hsky/YX2536": {
+"file": "yx2536-sky.webp",
+"color": "#bbbdb5"
+},
+"hsky/YX2537": {
+"file": "yx2537-sky.webp",
+"color": "#dfe0de"
+},
+"hsky/YX2501": {
+"file": "yx2501-sky.webp",
+"color": "#d9dbda"
+},
+"hsky/YX2502": {
+"file": "yx2502-sky.webp",
+"color": "#b6ae86"
+},
+"hsky/YX2503": {
+"file": "yx2503-sky.webp",
+"color": "#75542d"
+},
+"scrummy/A1201": {
+"file": "a1201.webp",
+"color": "#d6d5dc"
+},
+"scrummy/A1202": {
+"file": "a1202.webp",
+"color": "#bbb6a6"
+},
+"scrummy/A1203": {
+"file": "a1203.webp",
+"color": "#808080"
+},
+"scrummy/A1204": {
+"file": "a1204.webp",
+"color": "#302e31"
+},
+"scrummy/A1205": {
+"file": "a1205.webp",
+"color": "#171617"
+},
+"bouvardia/A1207": {
+"file": "a1207.webp",
+"color": "#f3f3f4"
+},
+"bouvardia/A1208": {
+"file": "a1208.webp",
+"color": "#d6d0c0"
+},
+"bouvardia/A1211": {
+"file": "a1211.webp",
+"color": "#706c6a"
+},
+"bouvardia/A1212": {
+"file": "a1212.webp",
+"color": "#3c3c3f"
+},
+"bouvardia/A1209": {
+"file": "a1209.webp",
+"color": "#a09382"
+},
+"bouvardia/A1210": {
+"file": "a1210.webp",
+"color": "#b7b6b4"
+},
+"maze-bo/A1311": {
+"file": "a1311.webp",
+"color": "#d7d9d9"
+},
+"maze-bo/A1312": {
+"file": "a1312.webp",
+"color": "#d4d1d2"
+},
+"maze-bo/A1313": {
+"file": "a1313.webp",
+"color": "#a6a6a6"
+},
+"maze-bo/A1314": {
+"file": "a1314.webp",
+"color": "#747474"
+},
+"gunny-bo/A814": {
+"file": "a814.webp",
+"color": "#e1ddd5"
+},
+"gunny-bo/A1401": {
+"file": "a1401.webp",
+"color": "#e0ddd5"
+},
+"gunny-bo/A902": {
+"file": "a902.webp",
+"color": "#9b9b9b"
+},
+"panda/A801": {
+"file": "a801.webp",
+"color": "#f6f6f6"
+},
+"panda/A804": {
+"file": "a804.webp",
+"color": "#d7d7d7"
+},
+"panda/A8012": {
+"file": "a8012.webp",
+"color": "#e0dbc8"
+},
+"panda/A8013": {
+"file": "a8013.webp",
+"color": "#b5ac99"
+},
+"panda/A8015": {
+"file": "a8015.webp",
+"color": "#afafaf"
+},
+"koala/A511": {
+"file": "a511.webp",
+"color": "#d5d5d5"
+},
+"koala/A515": {
+"file": "a515.webp",
+"color": "#d2d2d2"
+},
+"koala/A516": {
+"file": "a516.webp",
+"color": "#b7b7b7"
+},
+"koala/A517": {
+"file": "a517.webp",
+"color": "#463c36"
+},
+"koala/A518": {
+"file": "a518.webp",
+"color": "#1f1f1f"
+},
+"koala/A519": {
+"file": "a519.webp",
+"color": "#e0ddca"
+},
+"maze-lf/A3864": {
+"file": "a3864.webp",
+"color": "#efeced"
+},
+"maze-lf/A3866": {
+"file": "a3866.webp",
+"color": "#737271"
+},
+"maze-lf/A3867": {
+"file": "a3867.webp",
+"color": "#f2f4f5"
+},
+"maze-lf/A3869": {
+"file": "a3869.webp",
+"color": "#bcb9bd"
+},
+"bermuda/A1470": {
+"file": "a1470.webp",
+"color": "#eeeeee"
+},
+"bermuda/A1472": {
+"file": "a1472.webp",
+"color": "#f6f5ef"
+},
+"bermuda/A1473": {
+"file": "a1473.webp",
+"color": "#6d6761"
+},
+"bermuda/A1474": {
+"file": "a1474.webp",
+"color": "#9d9d9d"
+},
+"bermuda/A14711": {
+"file": "a14711.webp",
+"color": "#393939"
+},
+"gunny-lf/A811": {
+"file": "a811.webp",
+"color": "#e7e2d7"
+},
+"gunny-lf/A812": {
+"file": "a812.webp",
+"color": "#dcd7cd"
+},
+"solar5/A201": {
+"file": "a201.webp",
+"color": "#e3e3e1"
+},
+"solar5/A202": {
+"file": "a202.webp",
+"color": "#e2dbd2"
+},
+"solar5/A203": {
+"file": "a203.webp",
+"color": "#acacad"
+},
+"solar5/A204": {
+"file": "a204.webp",
+"color": "#989898"
+},
+"solar5/A205": {
+"file": "a205.webp",
+"color": "#353535"
+},
+"solar5/A206": {
+"file": "a206.webp",
+"color": "#4a3b35"
+},
+"solar3/A3101": {
+"file": "a3101.webp",
+"color": "#f7f6f3"
+},
+"solar3/A3102": {
+"file": "a3102.webp",
+"color": "#e6e1d9"
+},
+"solar3/A3103": {
+"file": "a3103.webp",
+"color": "#acacad"
+},
+"solar3/A3105": {
+"file": "a3105.webp",
+"color": "#292829"
+},
+"solar1/A1101": {
+"file": "a1101.webp",
+"color": "#f2f0ef"
+},
+"solar1/A1102": {
+"file": "a1102.webp",
+"color": "#eeebe5"
+},
+"solar1/A1103": {
+"file": "a1103.webp",
+"color": "#b4b4b4"
+},
+"solar1/A1105": {
+"file": "a1105.webp",
+"color": "#2c2b2c"
+},
+"matte/RRT5104": {
+"file": "rrt5104.webp",
+"color": "#a39482"
+},
+"matte/RRT5105": {
+"file": "rrt5105.webp",
+"color": "#d3ccbf"
+},
+"matte/RRT5106": {
+"file": "rrt5106.webp",
+"color": "#dbdad8"
+},
+"matte/RRT5110": {
+"file": "rrt5110.webp",
+"color": "#302d29"
+},
+"matte/RRT5102": {
+"file": "rrt5102.webp",
+"color": "#777777"
+},
+"matte/RRT5103": {
+"file": "rrt5103.webp",
+"color": "#a3a3a3"
+},
+"linear/DAG8001": {
+"file": "dag8001.webp",
+"color": "#dfe0e2"
+},
+"linear/DAG8002": {
+"file": "dag8002.webp",
+"color": "#d0caba"
+},
+"linear/DAG8003": {
+"file": "dag8003.webp",
+"color": "#a1a1a1"
+},
+"linear/DAG8004": {
+"file": "dag8004.webp",
+"color": "#948171"
+},
+"alpine/RRT2105": {
+"file": "rrt2105.webp",
+"color": "#e8e8e8"
+},
+"alpine/RRT2106": {
+"file": "rrt2106.webp",
+"color": "#e5e2d7"
+},
+"alpine/RRT2107": {
+"file": "rrt2107.webp",
+"color": "#8a8a8a"
+},
+"alpine/RRT2108": {
+"file": "rrt2108.webp",
+"color": "#8f7b5b"
+},
+"minimalist/DAB2401": {
+"file": "dab2401.webp",
+"color": "#dedee1"
+},
+"minimalist/DAB2403": {
+"file": "dab2403.webp",
+"color": "#d2d1cb"
+},
+"minimalist/DAB2405": {
+"file": "dab2405.webp",
+"color": "#929292"
+},
+"minimalist/DAB2406": {
+"file": "dab2406.webp",
+"color": "#707070"
+},
+"minimalist/DAB2408": {
+"file": "dab2408.webp",
+"color": "#988c7f"
+},
+"minimalist/DAB2412": {
+"file": "dab2412.webp",
+"color": "#272727"
+},
+"pebble/DAG32001": {
+"file": "dag32001.webp",
+"color": "#dedddb"
+},
+"pebble/DAG32002": {
+"file": "dag32002.webp",
+"color": "#dcd4ca"
+},
+"pebble/DAG32003": {
+"file": "dag32003.webp",
+"color": "#878787"
+},
+"pebble/DAG32004": {
+"file": "dag32004.webp",
+"color": "#4e4c4b"
+},
+"twill/DAG89101": {
+"file": "dag89101.webp",
+"color": "#d9dadb"
+},
+"twill/DAG89102": {
+"file": "dag89102.webp",
+"color": "#d5cab2"
+},
+"twill/DAG89103": {
+"file": "dag89103.webp",
+"color": "#827561"
+},
+"twill/DAG89104": {
+"file": "dag89104.webp",
+"color": "#818181"
+},
+"twill/DAG89105": {
+"file": "dag89105.webp",
+"color": "#575757"
+},
+"twill/DAG89106": {
+"file": "dag89106.webp",
+"color": "#2f2f2f"
+},
+"wave/DAG89001": {
+"file": "dag89001.webp",
+"color": "#dedede"
+},
+"wave/DAG89002": {
+"file": "dag89002.webp",
+"color": "#d1d0ce"
+},
+"wave/DAG89003": {
+"file": "dag89003.webp",
+"color": "#d6d1cb"
+},
+"wave/DAG89004": {
+"file": "dag89004.webp",
+"color": "#949494"
+},
+"wave/DAG89005": {
+"file": "dag89005.webp",
+"color": "#676767"
+},
+"wave/DAG89006": {
+"file": "dag89006.webp",
+"color": "#2a2a2a"
+},
+"drizzle/YM01": {
+"file": "ym01.webp",
+"color": "#dfdfdf"
+},
+"drizzle/YM02": {
+"file": "ym02.webp",
+"color": "#d5cfbf"
+},
+"drizzle/YM07": {
+"file": "ym07.webp",
+"color": "#735243"
+},
+"drizzle/YM08": {
+"file": "ym08.webp",
+"color": "#9b958b"
+},
+"drizzle/YM09": {
+"file": "ym09.webp",
+"color": "#dcd3c2"
+},
+"drizzle/YM10": {
+"file": "ym10.webp",
+"color": "#232223"
+},
+"drizzle/YM11": {
+"file": "ym11.webp",
+"color": "#605f60"
+},
+"botanical/BE501": {
+"file": "be501.webp",
+"color": "#e3dcd1"
+},
+"botanical/BE503": {
+"file": "be503.webp",
+"color": "#d4d3cf"
+},
+"botanical/RRT2103": {
+"file": "rrt2103.webp",
+"color": "#dcd7cf"
+},
+"botanical/BL5807": {
+"file": "bl5807.webp",
+"color": "#2a383e"
+}
+}
