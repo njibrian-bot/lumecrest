@@ -15,7 +15,7 @@ def page(file,title,desc,body,tray=False,cta=True):
     nav=''.join(f'<a href="{h}"{" aria-current=page" if h==file else ""}>{t}</a>' for h,t in NAV)
     c=f'''<section class="band cream cta"><div><h2>Tell us about your windows</h2><p class="lead">Rough sizes are enough to start a quote.</p></div>
 <div class="acts"><a class="btn dark" href="quote.html">Get a quote</a><a class="btn line" href="{tel(PHONE)}">Call {PHONE}</a></div></section>''' if cta else ''
-    t='<div class="tray" hidden><span role="status"></span><a class="btn" href="quote.html">Use these in my quote</a></div>' if tray else ''
+    t='<dialog id="big" aria-labelledby="bigname"><img id="bigimg" alt=""><div><p id="bigrange"></p><h2 id="bigname"></h2><p id="bigsub"></p><button class="btn dark" type="button" id="bigadd"></button><p class="hint">Screen colours are approximate. Ask us for a sample before you order.</p><div class="pn"><button class="chip" type="button" id="prev">Previous</button><button class="chip" type="button" id="next">Next</button></div></div><button type="button" id="bigx" aria-label="Close">×</button></dialog><div class="tray" hidden><span role="status"></span><a class="btn" href="quote.html">Use these in my quote</a></div>' if tray else ''
     doc=f'''<!DOCTYPE html>
 <html lang="en-CA">
 <head>
@@ -63,9 +63,9 @@ def library(kind,groups,keys,intro):
                 if not it: continue
                 code,name,light=it; f=FAB[G['id']+'/'+code]['file']; sub=' · '.join(x for x in ((code if name else ''),light) if x)
                 val=f'{kind}: {code}'+(f' {name}' if name else '')+(f' ({light.lower()})' if light else '')
-                o+=f'<button type="button" aria-pressed="false" data-f="{E(val)}"><img src="assets/fabric/{f}" alt="" width="240" height="240" loading="lazy">{E(name or code)}'+(f'<small>{sub}</small>' if sub else '')+'</button>'
+                o+=f'<div class="fb"><button class="zoom" type="button" aria-label="Enlarge {E(name or code)}"><img src="assets/fabric/{f}" alt="" width="240" height="240" loading="lazy">{E(name or code)}'+(f'<small>{sub}</small>' if sub else '')+f'</button><button class="add" type="button" aria-pressed="false" aria-label="Add {E(name or code)} to my shortlist" data-f="{E(val)}"></button></div>'
         o+='</div></section>'
-    return f'<section class="band" id="fabrics"><h2>Fabric library</h2><p class="lead">{intro} Tap any swatch to shortlist it for your quote.</p><div class="chips">{chips}</div>{o}</section>'
+    return f'<section class="band" id="fabrics"><h2>Fabric library</h2><p class="lead">{intro} Tap a fabric to see it larger, or tap + to shortlist it for your quote.</p><div class="chips">{chips}</div>{o}</section>'
 
 # ---------- home ----------
 def vf(gid,code,name,light): return [code,name,FAB[gid+'/'+code]['color'],light]
@@ -154,7 +154,7 @@ page('quote.html','Get a Quote for Custom Blinds | Lumecrest, Calgary & High Riv
 <section class="band"><div class="qf"><form id="quote" data-to="{EMAIL}"><h2>About you</h2><div class="row"><label class="fl">Name<input name="name" id="name" autocomplete="name" required></label><label class="fl">Phone<input name="phone" id="phone" type="tel" autocomplete="tel" required></label><label class="fl">Email (optional)<input name="email" id="email" type="email" autocomplete="email"></label><label class="fl">Location<select name="place" id="place"><option>Calgary</option><option>High River</option><option>Somewhere nearby</option></select></label></div>
 <h2>Your blinds</h2><div class="row"><label class="fl">Blind type<select name="type" id="type"><option>Not sure yet</option><option>Honeycomb</option><option>Roller</option><option>Zebra</option><option>A mix</option></select></label><label class="fl">Control<select name="control" id="control"><option>Not sure yet</option><option>Cordless</option><option>Motorized</option></select></label></div>
 <h2>Your windows</h2><div id="wins"></div><template id="wintpl"><div class="win"><label class="fl">Room<input placeholder="Living room"></label><label class="fl">Width (in)<input></label><label class="fl">Height (in)<input></label><label class="fl">Mount<select><option>Not sure</option><option>Inside mount</option><option>Outside mount</option></select></label><button type="button" aria-label="Remove this window">×</button></div></template><button class="chip" type="button" id="addwin">Add another window</button>
-<h2>Fabrics you like</h2><p id="noshort">None saved yet. Browse <a href="honeycomb.html#fabrics">honeycomb</a>, <a href="roller.html#fabrics">roller</a> or <a href="zebra.html#fabrics">zebra</a> fabrics and tap the ones you like, or skip this.</p><ul class="sl2" id="short"></ul>
+<h2>Fabrics you like</h2><p id="noshort">None saved yet. Browse <a href="honeycomb.html#fabrics">honeycomb</a>, <a href="roller.html#fabrics">roller</a> or <a href="zebra.html#fabrics">zebra</a> fabrics and tap + on the ones you like, or skip this.</p><ul class="sl2" id="short"></ul>
 <h2>Anything else?</h2><label class="fl">Notes<textarea name="notes" id="notes" rows="4"></textarea></label>
 <div class="acts"><button class="btn dark">Continue to email</button></div><p class="note">This opens your email app with the request filled in. Press send there to reach us.</p>
 <div class="done" id="done" hidden role="status"><h3>Your request is ready to send</h3><p>If your email app didn’t open, copy this and email it to <a href="mailto:{EMAIL}">{EMAIL}</a>, or call us.</p><pre id="msg"></pre><button class="btn dark" type="button" id="copy">Copy the request</button></div></form>

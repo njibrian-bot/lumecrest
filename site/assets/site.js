@@ -38,11 +38,28 @@ if(viz){
 }
 
 // fabric library
-$$('.sw button').forEach(b=>b.onclick=()=>toggle(b.dataset.f));
+$$('.add').forEach(b=>b.onclick=()=>toggle(b.dataset.f));
+const big=$('#big');let at=null;
+const show=fb=>{
+  at=fb;const im=$('img',fb),name=$('.zoom',fb).childNodes[1].textContent;
+  $('#bigimg').src=im.getAttribute('src').replace('fabric/','fabric/large/');$('#bigimg').alt=name+' fabric';
+  $('#bigname').textContent=name;$('#bigsub').textContent=$('small',fb)?.textContent||'';$('#bigrange').textContent=$('h3',fb.closest('.fg')).textContent;
+  paint();if(!big.open)big.showModal();
+};
+const step=n=>{const v=$$('.fg:not([hidden]) .fb');show(v[(v.indexOf(at)+n+v.length)%v.length])};
+if(big){
+  $$('.zoom').forEach(b=>b.onclick=()=>show(b.parentNode));
+  $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);$('#bigx').onclick=()=>big.close();
+  $('#bigadd').onclick=()=>toggle($('.add',at).dataset.f);
+  big.onclick=e=>{if(e.target===big)big.close()};
+  big.onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+  big.onclose=()=>$('.zoom',at).focus();
+}
 $$('.chips .chip').forEach(c=>c.onclick=()=>{$$('.chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));$$('.fg').forEach(g=>g.hidden=c.dataset.k!=='all'&&g.dataset.k!==c.dataset.k)});
 
 function paint(){
-  $$('.sw button').forEach(b=>b.setAttribute('aria-pressed',list.includes(b.dataset.f)));
+  $$('.add').forEach(b=>b.setAttribute('aria-pressed',list.includes(b.dataset.f)));
+  if(at)$('#bigadd').textContent=list.includes($('.add',at).dataset.f)?'✓ On your shortlist. Remove':'+ Add to my shortlist';
   const s=$('#save');if(s)s.textContent=list.includes(current)?'Saved to your shortlist. Remove':'Save this fabric for my quote';
   const tr=$('.tray');if(tr){tr.hidden=!list.length;$('span',tr).textContent=`${list.length} fabric${list.length===1?'':'s'} on your shortlist`}
   const q=$('#short');if(q){q.replaceChildren(...list.map(v=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=v+'  ×';b.setAttribute('aria-label','Remove '+v);b.onclick=()=>toggle(v);li.append(b);return li}));$('#noshort').hidden=!!list.length}
